@@ -105,6 +105,7 @@ uses the locally signed-in Copilot CLI through a loopback bridge: it reads the s
 scripts against the `bpy`-style API (a failing script is rolled back), looks up the API, takes
 viewport screenshots to check its work, and reads attached reference images, PDFs and text files.
 Prompts, scene details, screenshots and attachments are sent to GitHub Copilot for model responses.
+The model picker offers Copilot Auto and Claude Opus 5.5.
 Everything it changes for one message is a single undo step.
 
 **Files.** Native `.p3d` project format with autosave/recovery; import of `.blend` files written by

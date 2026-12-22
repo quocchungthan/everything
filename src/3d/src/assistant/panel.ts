@@ -19,6 +19,7 @@ import { type AssistantHost, runTool, toolSpecs } from './tools';
 
 export const ASSISTANT_MODELS: { id: string; label: string; title: string }[] = [
   { id: 'auto', label: 'Copilot Auto', title: 'Use the model selected automatically by Copilot' },
+  { id: 'claude-opus-5.5', label: 'Claude Opus 5.5', title: 'Use Claude Opus 5.5 through GitHub Copilot' },
 ];
 const DEFAULT_MODEL = 'auto';
 const SETTINGS_KEY = 'p3d:assistant';
